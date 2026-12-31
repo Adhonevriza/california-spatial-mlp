@@ -62,16 +62,16 @@ The modified dataset (`classification_3_california.csv`) is intentionally omitte
 
 ## Team — Kelompok 7
 
-- Evriza Ramadhan Maulana
-- Athallah Rafi Nurdiyanto
-- Akbar Kurnia Habibi
-- Wira Windraya B.
-- Donni Sondang Siagian Pardosi
-- Luthfi Adiyatma
+- **Evriza Ramadhan Maulana** — [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana) · [GitHub](https://github.com/Adhonevriza)
+- **Athallah Rafi Nurdiyanto** — [LinkedIn](https://www.linkedin.com/in/athallah-rafi-nurdiyanto/)
+- **Akbar Kurnia Habibi** — [LinkedIn](https://www.linkedin.com/in/akbar-kurnia-habibi-7aa778338/)
+- **Wira Windraya Bayanaka** — [LinkedIn](https://www.linkedin.com/in/wira-windraya-bayanaka-243391327/)
+- **Donni Sondang Siagian Pardosi** — [LinkedIn](https://www.linkedin.com/in/donnisondang/)
+- **Luthfi Adiyatma** — [LinkedIn](https://www.linkedin.com/in/luthfiadiyatma/)
 
 ## References
 
-- Holzmüller, D., Grinsztajn, L., & Steinwart, I. (2024). Better by default: Strong pre-tuned MLPs and boosted trees on tabular data. *Advances in Neural Information Processing Systems*, 37.
-- Petkovski, I. (2025). Optimizing multilayer perceptron neural network hyperparameters. *Journal of Process Management and New Technologies*, 13(1–2), 81–101.
-- Stock, A. (2025). Choosing blocks for spatial cross-validation: Lessons from a marine remote sensing case study. *Frontiers in Remote Sensing*, 6, Article 1531097.
-- Yoo, M., & Koo, H. (2025). Exploring the impact of spatial autocorrelation on optimistic bias in cross-validation and assessing the effectiveness of spatial cross-validation. *Cartography and Geographic Information Science*, 52(5), 596–609. https://doi.org/10.1080/15230406.2024.2422593
+- Holzmüller, D., Grinsztajn, L., & Steinwart, I. (2024). Better by default: Strong pre-tuned MLPs and boosted trees on tabular data. *Advances in Neural Information Processing Systems*, 37. [DOI](https://doi.org/10.52202/079017-0837)
+- Petkovski, I. (2025). Optimizing multilayer perceptron neural network hyperparameters. *Journal of Process Management and New Technologies*, 13(1–2), 81–101. [DOI](https://doi.org/10.5937/jpmnt13-58965)
+- Stock, A. (2025). Choosing blocks for spatial cross-validation: Lessons from a marine remote sensing case study. *Frontiers in Remote Sensing*, 6, Article 1531097. [DOI](https://doi.org/10.3389/frsen.2025.1531097)
+- Yoo, M., & Koo, H. (2025). Exploring the impact of spatial autocorrelation on optimistic bias in cross-validation and assessing the effectiveness of spatial cross-validation. *Cartography and Geographic Information Science*, 52(5), 596–609. [DOI](https://doi.org/10.1080/15230406.2024.2422593)
