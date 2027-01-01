@@ -1,6 +1,6 @@
 # Single-Layer Neural Network vs. Multilayer Perceptron (MLP) on Spatial California Housing Data
 
-> **Coursework Disclaimer:** This repository archives a Group 7 final project for *Statistical Machine Learning* (Class B), Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS). It is a student academic portfolio project and not an official publication or repository of ITS.
+> **Coursework Disclaimer:** This repository archives a Group 7 course assignment for *Statistical Machine Learning* (Class B), Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS). It is a student academic portfolio project and not an official publication or repository of ITS.
 
 ## Overview
 
